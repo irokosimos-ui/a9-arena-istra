@@ -7,8 +7,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317211f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' font-weight='700' fill='%23d8ef92'%3EA9%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Интерактивная 3D-демонстрация многофункционального спортивно-образовательного комплекса А9 Арена.">
 <title>А9 Арена · 3D</title>
-<script type="module" crossorigin src="./assets/index-Dl_eXtWC.js?v=20261118-1"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BWUp-p44.css?v=20261112-8">
+<script type="module" crossorigin src="./assets/index-Dl_eXtWC.js?v=20261130-1"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BWUp-p44.css?v=20261130-1">
 </head>
 <body>
 <div id="app">
@@ -94,6 +94,16 @@
   </div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <div id="error" class="error-panel" hidden><strong>3D-сцена недоступна</strong><p>Попробуйте обновить страницу или открыть сайт в другом браузере.</p></div>
+
+  <dialog id="budget-access-dialog" class="budget-dialog access-dialog" aria-labelledby="budget-access-title">
+    <form id="budget-access-form" class="access-shell">
+      <div class="access-heading"><div><h2 id="budget-access-title">Доступ к бюджету</h2><p>Введите пароль для просмотра общего бюджета проекта.</p></div><button id="budget-access-close" class="budget-close" type="button" aria-label="Закрыть окно ввода пароля"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div>
+      <label for="budget-password">Пароль</label>
+      <input id="budget-password" name="password" type="password" inputmode="numeric" autocomplete="off" required aria-describedby="budget-access-error">
+      <p id="budget-access-error" class="access-error" role="alert" hidden>Неверный пароль. Попробуйте ещё раз.</p>
+      <div class="access-actions"><button id="budget-access-cancel" class="access-cancel" type="button">Отмена</button><button class="access-submit" type="submit">Открыть бюджет</button></div>
+    </form>
+  </dialog>
 
   <dialog id="budget-dialog" class="budget-dialog" aria-labelledby="budget-title">
     <div class="budget-shell">
